@@ -1,0 +1,2008 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.header{
+    max-width: 100%;
+    background-color: #2A004E;
+    padding: 10px;
+    color: white;
+}
+.head-content{
+    padding: 10px;
+}
+.heading{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.heading h1 a{
+    text-decoration: none;
+    color: white;
+}
+.heading h1,i{
+    cursor: pointer;
+    text-decoration: none;
+    color: white;
+}
+.heading i{
+    font-size: 2rem;
+    background-color: rgb(255, 255, 255, 0.3);
+    padding: 10px;
+    border-radius: 50px;
+}
+.count-icon{
+    position: absolute;
+    top: 2%;
+}
+.count-icon p{
+    position: relative;
+    font-size: 0.8em;
+    padding: 5px;
+    background-color: rgb(255, 255, 255, 0.5);
+    left: 80%;
+    border-radius: 50px;
+    color: black;
+}
+.navbar{
+    background-color: darkgoldenrod;
+    max-width: 100%;
+    padding: 10px;
+}
+.nav-content{
+    padding: 5px;
+}
+.filter-content-div{
+    position: fixed;
+}
+.filter-content-div i{
+    position: relative;
+    font-size: 2em;
+    background-color: rgba(0, 0, 0, 0.8);
+    padding: 8px;
+    border-radius: 50px;
+    z-index: 3999;
+    top: 75vh;
+}
+.nav-content ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+.nav-content ul li{
+    list-style: none;
+    padding: 5px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    cursor: pointer;
+}
+.nav-content ul li a{
+    text-decoration: none;
+    color: black;
+}
+.nav-content ul li a:hover{
+    color: white;
+}
+.search-bar{
+    background-color: darksalmon;
+    padding: 7px;
+    max-width: 100%;
+    position: relative;
+}
+.search{
+    text-align: center;
+    position: relative;
+}
+.search i{
+    position: absolute;
+    left: 63%;
+    bottom: 25%;
+    color: rgba(50, 50, 50, 0.8);
+}
+.search input{
+    border: none;
+    padding: 10px;
+    width: 30%;
+    border-radius: 30px;
+    padding-left: 30px;
+}
+.search input:focus{
+    outline: none;
+}
+.main-back-photo {
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://thumbs.dreamstime.com/z/super-sale-phone-banner-mobile-clearance-sale-discount-poster-smartphone-sale-marketing-special-offer-promotion-super-sale-phone-108327967.jpg');
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    height: 60vh; 
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+}
+
+.slider-frame {
+    overflow: hidden;
+    width: 800px; 
+    height: 300px;
+    position: relative;
+}
+
+.slide-images {
+    display: flex;
+    position: absolute;
+    width: 300%;
+    height: 100%;
+    animation: slide_animation 12s infinite ease-in-out;
+}
+.img-container {
+    width: 100%;
+    height: 100%;
+}
+
+.img-container img {
+    width: 100%; 
+    height: 100%;
+}
+@keyframes slide_animation {
+    0% {
+        left: 0; 
+    }
+    33% {
+        left: -100%;
+    }
+    66% {
+        left: -200%;
+    }
+    100% {
+        left: -200%;
+    }
+}
+
+.container-body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    min-height: 60vh;
+    background-color: aliceblue;
+    padding: 20px;
+  }
+  
+  .card-wrapper {
+    width: 100%; 
+    max-width: 1200px;
+    position: relative;
+  }
+  
+  .card-link {
+    user-select: none;
+    display: block;
+    padding: 18px;
+    background-color: darkgoldenrod;
+    border-radius: 12px;
+    text-decoration: none;
+    box-shadow: 0px 10px 10px rgb(0, 0, 0, 0.5);
+    border: 2px solid transparent;
+    transition: 0.2s ease;
+  }
+  
+  .card-link:hover {
+    border-color: blue;
+  }
+
+  .card-img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  
+  .img-name {
+    color: black;
+    background-color: rgb(255, 255, 255, 0.5);
+    padding: 5px;
+    width: fit-content;
+    border-radius: 20px;
+    display: block;
+    text-align: center;
+    margin-top: 10px;
+  }
+  
+  .swiper-pagination {
+    position: absolute;
+    bottom: 10px;
+    text-align: center;
+    width: 100%;
+  }
+  
+  .swiper-pagination-bullet {
+    background-color: rgb(176, 174, 99);
+  }
+  
+  .swiper-button-next, .swiper-button-prev {
+    color: rgb(169, 158, 74);
+    z-index: 10;
+  }
+  .offers-products{
+    max-width: 100%;
+    background-color: beige;
+  }
+  .product-heading{
+    color: #2A004E;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-align: center;
+  }
+  .products-offer{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    column-gap: 15px;
+    flex-wrap: wrap;
+    row-gap: 20px;
+  }
+  .pro-off{
+    background-color: aliceblue;
+    border: black 2px solid;
+    border-radius: 20px;
+    padding: 5px;
+    width: 23%;
+    cursor: pointer;
+  }
+  .off-img{
+    padding: 5px;
+    overflow: hidden;
+    border-radius: 20px;
+  }
+  .off-img img{
+    width: 100%;
+    border-radius: 20px;
+    transition: transform 0.3s ease;
+    object-fit: cover;
+    height: 300px;
+  }
+  .off-img img:hover{
+    transform: scale(1.1);
+  }
+  .offer-details{
+    background-color: rgb(100, 149, 237, 0.5);
+    border-radius: 10px;
+    padding: 5px;
+  }
+  .offer-name{
+    text-align: center;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 1.5em;
+    font-weight: bold;
+  }
+  .off-price{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    padding-top: 5px;
+  }
+  .off-price p{
+    color: rgb(3, 189, 3);
+    text-decoration: line-through;
+  }
+  .off-price b{
+    color: brown;
+  }
+.offer-percentage{
+    padding: 2px;
+}
+.offer-percentage p{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: hsla(2, 100%, 50%, 0.966);
+    width: 25px;
+    height: 25px;
+    padding: 5px;
+    border-radius: 50px;
+    color: white;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    border: 2px rgb(255, 255, 255,0.5) solid;
+    font-size: 0.8em;
+}
+
+
+
+
+
+.footer{
+    background-color: #2A004E;
+    max-width: 100%;
+    padding: 10px;
+    margin-top: 20px;
+    color: white;
+    position: relative;
+}
+.footer-details{
+    background-color: rgb(255, 255, 255, 0.2);
+    padding: 10px;
+}
+.company-name{
+    font-size: 1.2em;
+    text-align: center;
+}
+.additional-details{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.shopping{
+    background-color: rgb(255, 255, 255, 0.2);
+    border-radius: 10px;
+    width: 16%;
+    padding: 10px;
+    margin-top: 20px;
+    column-gap: 10px;
+    text-align: justify;
+    flex-direction: column;  
+    justify-content: space-between;
+    height: 100%;
+}
+.shopping ul{
+    list-style: none;
+}
+.shopping ul h3{
+    color: rgba(0, 0, 0, 0.5);
+    margin-bottom: 10px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 1.1em;
+}
+.shopping ul li a{
+    cursor: pointer;
+    text-decoration: none;
+    color: white;
+}
+.shopping ul li a:hover{
+    color: black;
+}
+.feedback input{
+    border: none;
+    padding-left: 5px;
+    padding-top: 2px;
+    padding-bottom: 2px;
+    margin: 5px;
+    width: 90%;
+}
+.feedback .message form input[type="number"], textarea{
+    border: none;
+    padding-left: 0px;
+    padding-top: 2px;
+    padding-bottom: 2px;
+    margin: 5px;
+    width: 90%;
+    border-radius: 0px;
+}
+.feedback textarea{
+    border: none;
+    padding-left: 0px;
+    padding-top: 2px;
+    padding-bottom: 2px;
+    margin: 5px;
+    width: 90%;
+}
+.feedback form input[type="submit"]{
+    padding: 8px;
+    width: 70px;
+    background-color: darkgoldenrod;
+    color: white;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+}
+.feedback form input[type="submit"]:hover{
+    background-color: goldenrod;
+}
+.feedback form input,textarea:focus{
+    outline: none;
+}
+.contact-icon{
+    margin-top: 20px;
+}
+.icon-details{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    
+}
+.icon-details i{
+    font-size: 30px;
+    color: rgb(0, 255, 0);
+}
+.icon-details span a{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 16px;
+    cursor: pointer;
+    text-decoration: none;
+    color: white;
+    
+}
+.icon-details span a:hover{
+    color: black;
+}
+
+
+
+
+.login-body{
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://th.bing.com/th/id/R.3a686e7dc3fe14001a9011b4d4637718?rik=k1qLDIMRVPQUwQ&pid=ImgRaw&r=0');
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    object-fit: cover;
+}
+.login{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+}
+.sign-in-login{
+    width: 35%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: #2A004E;
+    padding: 10px;
+    border-radius: 10px;
+}
+.sign-in-box{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: column;
+    background-color: darksalmon;
+    padding: 20px;
+    border-radius: 10px;
+    row-gap: 20px;
+    width: 90%;
+}
+.sign-in-login h1{
+    text-align: center;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: white;
+    margin-bottom: 10px;
+}
+.img-photo{
+    padding: 5px;
+    border-radius: 10px;
+    border: black 3px solid;
+    width: 100%;
+}
+.img-photo img{
+    width: 100%;
+    border-radius: 5px;
+    background-size: cover;
+}
+.sign-in-details{
+    padding: 10px;
+    border-radius: 10px;
+    background-color: darkgoldenrod;
+    width: 100%;
+}
+.sign-in-details h2{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-bottom: 20px;
+    text-align: center;
+}
+.sign-in-details form{
+    padding: 10px;
+    margin-right: 10px;
+}
+.sign-in-details form label{
+    display: block;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.sign-in-details form input[type="text"],.sign-in-account-details input[type="email"],.forget-password-form input[type="email"]{
+    border: none;
+    padding: 6px;
+    width: 100%;
+    padding-left: 10px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+}
+.sign-in-details form input[type="text"],.sign-in-account-details input[type="email"],.forget-password-form input[type="email"]:focus{
+    outline: none;
+}
+.sign-in-details form input[type="submit"]{
+    padding: 5px;
+    margin: 5px 0px 5px;
+    background-color: brown;
+    border: none;
+    color: white;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    border-radius: 6px;
+    width: 100%;
+    cursor: pointer;
+}
+.forget{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 3px 0px 5px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.forget p a{
+    color: rgb(0, 255, 251);
+    cursor: pointer;
+    text-decoration: none;
+}
+.forget p a:hover{
+    text-decoration: underline;
+}
+
+.sign-in-details form input[type="submit"]:hover{
+    background-color: rgb(255, 0, 0);
+}
+#forget-link{
+    color: rgb(0, 255, 251);
+}
+#forget-link:hover{
+    text-decoration: none;
+}
+
+.account-link{
+    padding-left: 10px;
+    text-align: center;
+}
+.account-link a{
+    color: rgb(0, 255, 251);
+    text-decoration: none;
+}
+.account-link a:hover{
+    text-decoration: underline;
+}
+.sign-in-account-details{
+    display: none;
+}
+.forget-password-form{
+    display: none;
+}
+
+
+
+
+
+.about-us-page{
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://unblast.com/wp-content/uploads/2019/01/Responsive-Mockup-1024x683.jpg');
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    height: 100%;
+}
+.about-content-header-div{
+    padding: 10px;
+}
+.about-content-div{
+    width: 100%;
+    height: 30%;
+}
+.middle-heading{
+    padding: 10px;
+    display: grid;
+    place-items: center; 
+}
+.middle-heading h1{
+    color: white;
+    font-family: "Playwrite AU SA", serif;
+    font-size: 1.8em;
+}
+.about-main-content{
+    padding: 10px;
+    display: grid;
+    place-items: center;             
+}
+.about-content{
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+}
+.about-details{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    width: 23%;
+    box-sizing: border-box;
+    row-gap: 10px;
+}
+
+.aboutus-icon-heading h3{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: white;
+}
+.about-us-details-content{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: white;
+}
+.our-service{
+    color: white;
+    padding: 10px;
+}
+.our-service-heading{
+    padding: 10px 0px 10px;
+}
+.our-service-heading h2{
+    font-family: "Playwrite AU SA", serif;
+    font-size: 1.2em;
+}
+.our-service p{
+    text-align: justify;
+}
+
+
+
+
+
+.upon-main-div{
+    padding: 10px;
+    background: darksalmon;
+    display: flex;
+    justify-content: space-around;
+    flex-direction: column;
+}
+.contact-us-shorts{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10%;
+}
+.upon-heading-div{
+    padding: 10px;
+    margin-top: 20px;
+}
+.upon-heading-div h1{
+    font-family: "Playwrite AU SA", serif;
+    text-align: center;
+    font-size: 1.6em;
+    color: rgb(255, 255, 255, 0.8);
+}
+.contact-us-shorts{
+    margin-top: 50px;
+    background-color: rgb(0, 0, 0,0.2);
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 3px 3px 3px black;
+}
+.contact-us-details{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    row-gap: 20px;
+    background-color: rgb(0, 0, 0, 0.2);
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 3px 3px 3px rgb(0, 0, 0, 0.5);
+    width: 30%;
+}
+.contactus-icon i{
+    font-size: 40px;
+    background-color: rgb(0, 0, 0, 0.5);
+    padding: 10px;
+    border-radius: 50px;
+}
+.contact-us-icon-heading h2{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: rgb(255, 255, 255, 0.8);
+}
+.contact-us-short-details p{
+    text-align: center;
+    font-weight: bold;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    line-height: 25px;
+}
+.contact-us-short-details p strong{
+    color: white;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.message-us-div{
+    padding: 10px;
+}
+.contact-us-message-div{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 10px;
+    column-gap: 30px;
+}
+.message-paragrap{
+    width: 60%;
+}
+.message-us-heading{
+    text-align: center;
+    margin: 20px 0px 20px;
+}
+.message-us-heading h1{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.message-us-p{
+    line-height: 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-align: justify;
+}
+.message-us-photo{
+    width: 50%;
+    box-shadow: 3px 3px 3px;
+    border-radius: 5px;
+    padding: 10px;
+    float: left;
+    margin-top: 20px;
+    margin-right: 20px;
+}
+.message-us-photo img{
+    width: 90%;
+}
+.message-us-photo-details p{
+    margin-top: 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-align: justify;
+}
+.contact-message-div{
+    padding: 10px;
+    border: black 3px solid;
+    box-shadow: 3px 3px 3px black;
+    border-radius: 10px;
+    width: 30%;
+}
+.contact-message-div h1{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.contact-form{
+    padding: 10px;
+}
+.contact-form label{
+    display: block;
+    margin-bottom: 5px;
+    margin-top: 5px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.contact-form input[type="text"],.contact-form input[type="email"],textarea{
+    width: 100%;
+    border: black 1px solid;
+    padding-left: 10px;
+    padding-top: 3px;
+    padding-bottom: 3px;
+    border-radius: 5px;
+}
+.contact-form input[type="text"],input[type="email"],textarea:focus{
+    outline: none;
+}
+
+.contact-form input[type="submit"]{
+    padding: 10px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    border: none;
+    background-color: darkgoldenrod;
+    width: 20%;
+    border-radius: 5px;
+    margin: 10px 0px 10px;
+    cursor: pointer;
+    color: white;
+    font-size: 1.2em;
+}
+.contact-form input[type="submit"]:hover{
+    background-color: goldenrod;
+}
+
+
+
+
+.filter-icon{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    row-gap: 3px;
+    cursor: pointer;
+}
+.filter-icon p{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: bold;
+}
+.mobiles-phone{
+    background-color: antiquewhite;
+    padding: 10px;
+    margin-top: 30px;
+}
+.mobiles-phone h1{
+    text-align: center;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    padding: 5px;
+    margin: 10px 0px 10px;
+}
+.products-box{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    row-gap: 30px;
+}
+.product-content{
+    width: 20%;
+    background-color: darkgoldenrod;
+    border-radius: 10px;
+    box-shadow: black 2px 2px 2px;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    row-gap: 5px;
+    cursor: pointer;
+}
+.product-content .products-img{
+    padding: 5px;
+    overflow: hidden;
+    text-align: center;
+}
+.product-content .products-img img{
+    width: 90%;
+    height: 35vh;
+    border-radius: 10px;
+    border: black 2px solid;
+    transition: transform 0.4s ease;
+
+}
+.product-content:hover .products-img img{
+    transform: scale(1.1);
+}
+.products-brand h3, .products-type h3{
+    color: white;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 1.5em;
+    text-align: center;
+}
+.product-brand-details{
+    background-color: rgb(255, 167, 236);
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;  
+    row-gap: 5px;
+    margin-left: -10px;  
+    margin-right: -10px;
+    width: calc(100% + 20px); 
+    margin-bottom: 10px;
+}
+.products-name, .products-version{
+    text-align: center;
+    margin-top: 10px;
+}
+.products-name b, .products-version b{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 1.2em;
+}
+.products-price-option{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-bottom: 5px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 1.2em;
+    padding: 5px;
+}
+.products-price-option span{
+    color: rgb(0, 110, 255);
+}
+.products-price-option p{
+    color: rgb(255, 30, 0);
+}
+
+
+
+.filter-option {
+    position: absolute;
+    top: 0%;
+    left: 70%;
+    background-color: white;
+    width: 30%;
+    height: 100%;
+    transform: translateX(0%);
+    transition: transform 3s ease;
+    display: none;
+}
+.close-icon{
+    padding: 10px;
+}
+.close-icon i{
+    font-size: 2em;
+
+}
+.filter-box{
+    text-align: right;
+    padding: 10px;
+    height: 100%;
+}
+.filter-details{
+    background-color: antiquewhite;
+    padding: 5px;
+}
+.filter-details ul{
+    list-style: none;
+    margin-right: 10px;
+}
+.filter-details ul a{
+    text-decoration: none;
+    color: black;
+}
+.filter-details ul li{
+    padding: 10px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 1.2em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 1s;
+}
+.filter-details ul li:hover{
+    background-color: #2A004E;
+    color: white;
+}
+
+
+
+
+
+
+.product-inform{
+    padding: 10px;
+    background-color: azure;
+}
+.product-details-inform{
+    padding: 10px;
+    background-color: white;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-column-gap: 30px;
+}
+.product-photo-and-sub-photo{
+    padding: 10px;
+}
+.product-main-photo{
+    padding: 5px;
+    border: 2px black solid;
+    border-radius: 5px;
+    text-align: center;
+    margin-bottom: 15px;
+}
+.product-main-photo img{
+    width: 100%;
+    border-radius: 5px;
+    height: 80vh;
+}
+.product-sub-photos{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-column-gap: 10px;
+}
+.img-div{
+    border: 1px black solid;
+    padding: 5px;
+    cursor: pointer;
+    text-align: center;
+}
+.img-div img{
+    width: 95%;
+    height: 100%;
+}
+.img-div:hover{
+    border-color: rgb(0, 217, 255);
+}
+.product-sub-photos .img-div p{
+    color: red;
+    font-size: 16px;
+    text-align: center;
+}
+.product-specifiation{
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: left;
+    row-gap: 30px;
+}
+.product-name{
+    text-align: center;
+    padding: 10px;
+}
+.product-name h3{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 1.5em;
+}
+.product-inform-price h3{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: rgb(0, 173, 0);
+    font-size: 1.5em;
+    font-weight: 400;
+}
+.product-details-specification p{
+    font-size: 16px;                  
+    font-family: 'Courier New', Courier, monospace;                 
+    padding: 20px;                    
+    border-radius: 10px;              
+    border: 2px solid #000000;        
+    background-color: #f4f4f4;     
+    text-align: justify;              
+       
+}
+.product-add-to-cart-option{
+    padding: 5px 0px 5px;
+}
+.product-add-to-cart-option form button{
+    background-color: rgb(255, 17, 0);
+    padding: 10px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 1.2em;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+.product-add-to-cart-option form i{
+    color: white;
+    margin-right: 10px;
+    font-size: 1.2em;
+}
+.product-add-to-cart-option form:hover input{
+    background-color: rgb(160, 11, 0);
+}
+
+
+
+
+
+.add-to-cart-header{
+    padding: 10px;
+    background-color: rgb(241, 255, 248);
+    margin-top: 50px;
+}
+.add-to-cart-products{
+    padding: 10px;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-row-gap: 30px;
+}
+.add-to-cart-items{
+    padding: 10px;
+    display: grid;
+    grid-template-columns: 0.2fr 1fr 1fr 1fr 1fr;
+    background-color: rgb(195, 255, 225);
+    border-radius: 5px;
+}
+.add-to-cart-delete-icon{
+    padding: 10px;
+}
+.add-to-cart-delete-icon i{
+    font-size: 2em;
+    font-weight: 400;
+}
+.select-tick-item{
+    padding: 10px;
+    border-right: 1px black solid;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.select-tick-item input{
+    transform: scale(1.5);
+}
+.select-tick-item input:checked{
+    background-color: #2A004E;
+    color: white;
+}
+.add-to-cart-item-photo{
+    padding: 10px;
+    border-right: 1px black solid;
+}
+.add-to-cart-item-photo img{
+    width: 100%;
+    height: 30vh;
+}
+.add-to-cart-item-describtion{
+    padding: 10px;
+    border-right: 1px solid black;
+}
+.add-to-cart-item-describtion h3{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 1.5em;
+    text-align: center;
+    margin: 10px 0px 10px;
+}
+.add-to-cart-item-describtion p{
+    text-align: justify;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin: 10px 0px 10px;
+}
+.add-to-cart-price-range{
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    row-gap: 10%;
+}
+.add-to-cart-price-range h3{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 1.5em;
+    text-align: center;
+    margin: 10px 0px 10px;
+}
+.add-to-cart-price-range p{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 1.3em;
+    color: rgb(255, 28, 28);
+}
+.total-price-div{
+    padding: 10px;
+    background-color: darksalmon;
+    margin-top: 20px;
+}
+.total-price-and-checkout{
+    padding: 10px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.total-price-name{
+    padding: 10px;
+}
+.total-price-name h2{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 1.5em;
+}
+.total-price-add-to-cart{
+    padding: 10px;
+}
+.total-price-add-to-cart h2{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 1.5em;
+}
+.chekout-button{
+    padding: 10px;
+}
+.chekout-button a{
+    text-decoration: none;
+    color: transparent;
+}
+.chekout-button a button{
+    background-color: rgb(255, 30, 0);
+    color: white;
+    padding: 8px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 1.2em;
+    cursor: pointer;
+    border: none;
+    border-radius: 2px;
+}
+.chekout-button a button:hover{
+    background-color: rgb(179, 0, 0);
+}
+
+
+
+
+.admin-photo-slider{
+    border: box;
+}
+.admin-photo{
+    position: relative;
+}
+.admin-photo img{
+    width: 100%;
+    height: 60vh;
+}
+.admin-photo::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0)); 
+    pointer-events: none;
+}
+
+.admin-name-div{
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)), url('https://st.depositphotos.com/1002881/1314/i/450/depositphotos_13147977-stock-photo-admin-tag.jpg');
+    background-position: center center;
+    background-size: auto 100%;
+    background-repeat: repeat-x;
+    padding: 10px;
+    height: 100%;
+    margin-top: 10px;
+}
+.admin-name-div h1{
+    color: white;
+    font-family: "Playwrite AU SA", serif;
+    font-size: 2.7em;
+    text-align: center;
+}
+.main-admin-select-box{
+    background-color: white;
+    padding: 10px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 20px;
+}
+.admin-select-inner-box{
+    padding: 10px;
+    margin: 10px;
+    background-color: white;
+    box-shadow: 2px 2px 2px;
+    border: 2px black solid;
+}
+.admin-select-review-box{
+    padding: 10px;
+    margin: 10px;
+    background-color: white;
+    box-shadow: 2px 2px 2px;
+    border: 2px black solid;
+}
+.admin-select-inner-box h2{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 2em;
+    padding: 10px;
+    color: #2A004E;
+}
+.admin-select-review-box h2{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 2em;
+    padding: 10px;
+    color: #2A004E;
+}
+.inner-box-content{
+    padding: 10px;
+}
+.inner-box-content ul a{
+    text-decoration: none;
+    color: black;
+    padding: 10px;
+    cursor: pointer;
+}
+.inner-box-content ul a li{
+    list-style: none;
+    padding: 10px;
+    background-color: burlywood;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 1.2em;
+    transition: 0.8s ease;
+}
+.inner-box-content ul a li:hover{
+    background-color: #2A004E;
+    color: white;
+}
+.forms{
+    padding: 10px;
+}
+.form-photo-cata{
+    display: flex;
+    justify-content: space-around;
+    align-items: first baseline;
+    flex-direction: column;
+    row-gap: 20px;
+}
+.form-category{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    column-gap: 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.images-front{
+    border: 1px black solid;
+    text-align: center;
+    padding: 5px;
+}
+.images-front img{
+    width: 100px;
+    height: 100px;
+}
+.offer-photos-add-form{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    display: none;
+}
+.update-form-body{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 10px;
+}
+.product-update-form-div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    margin: 50px 0px 50px;
+}
+
+.offer-photo-form{
+    padding: 10px;
+    border: 2px black solid;
+    box-shadow: 2px 2px 2px;
+}
+.offer-photo-form h1{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 1.5em;
+    padding: 10px;
+}
+.offer-photo-form form{
+    padding: 10px;
+    margin-right: 10px;
+}
+.additional-photos{
+    margin: 5px 0px 5px;
+    transition: all 0.3s ease;
+}
+.additional-photos p{
+    padding: 3px 3px 3px;
+    border-radius: 8px;
+    width: fit-content;
+    cursor: pointer;
+    margin: 3px 0px 3px;
+    font-size: 16px;
+    border: 2px solid #ccc;
+    background-color: #f9f9f9;
+    color: #333;
+    transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+.additional-photos p:hover{
+    border-color: #3498db;
+    background-color: #ecf0f1;
+}
+.photos-additional{
+    padding: 5px 0px 5px;
+    margin: 3px 0px 3px;
+    display: none; 
+    overflow: hidden;
+    transition: opacity 0.3s ease, height 0.3s ease;
+}
+.photos-additional.show {
+    height: auto; 
+}
+.offer-photo-form form label{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.offer-photo-form form input[type="file"]{
+    box-shadow: 2px 2px 2px black;
+    padding: 5px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    cursor: pointer;
+    display: block;
+    margin: 10px 0px 10px;
+}
+.offer-photo-form form input[type="submit"]{
+    padding: 5px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    cursor: pointer;
+    background-color: rgb(255, 60, 0);
+    margin: 10px 0px 10px;
+    border: none;
+    box-shadow: 2px 2px 2px black;
+    font-size: 1.2em;
+    color: white;
+    border-radius: 2px;
+}
+.offer-photo-form form input[type="text"], input[type="number"], textarea{
+    border: 1px black solid;
+    display: block;
+    margin: 10px 0px 10px;
+    padding: 5px;
+    padding-left: 10px;
+    border-radius: 2px;
+    width: 100%;
+}
+.offer-photo-form form input[type="text"], input[type="number"], textarea:focus{
+    outline: none;
+}
+.offer-photo-form form textarea {
+    width: 100%;
+    height: 50px;
+    overflow-y: hidden;
+    resize: vertical;
+    box-sizing: border-box;
+    font-size: 1.1em;
+    transition: height 0.5s ease, font-size 0.3s ease;
+}
+.offer-photo-form form textarea:hover{
+    height: 300px;
+    font-size: 1.3em;
+    overflow-y: auto;
+}
+.close-icon-form{
+    font-size: 2em;
+    margin: 10px;
+}
+
+
+
+.product-Type {
+    margin: 10px 0;
+    font-family: Arial, sans-serif;
+}
+.product-Type select {
+    width: 100%;
+    padding: 12px 20px;
+    font-size: 16px;
+    border-radius: 8px;
+    border: 2px solid #ccc;
+    background-color: #f9f9f9;
+    color: #333;
+    transition: all 0.3s ease;
+}
+.product-Type select:hover {
+    border-color: #3498db;
+    background-color: #ecf0f1;
+}
+.product-Type select:focus {
+    outline: none;
+    border-color: #3498db;
+    box-shadow: 0 0 5px rgba(52, 152, 219, 0.6);
+}
+.product-Type option {
+    padding: 10px;
+    font-size: 16px;
+}
+.product-Type option:first-child {
+    color: #888;
+}
+
+
+
+
+.customer-view-option{
+    display: none;
+}
+.cutomer-review-table{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 10px;
+}
+.cutomer-view-point{
+    padding: 10px;
+    background-color: #f4f4f4;
+    display: none;
+    overflow-y: visible;
+    overflow-x: auto;
+}
+.cutomer-view-point h1{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 2em;
+    font-weight: 500;
+    color: #2A004E;
+    margin: 20px 0px 20px;
+    text-align: center;
+}
+.cutomer-view-point table{
+    border-collapse: collapse;
+    width: 100%;
+    padding: 5px;
+}
+.cutomer-view-point table thead{
+    background-color: #2A004E;
+}
+.cutomer-view-point table thead th{
+    color: white;
+    padding: 10px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-align: center;
+}
+.cutomer-view-point table tbody tr td{
+    padding: 10px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.cutomer-view-point table tbody tr:nth-child(even){
+    background-color: darkgoldenrod;
+}
+.cutomer-view-point tr td button{
+    background-color: red;
+    border: none;
+    padding: 5px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: white;
+    cursor: pointer;
+}
+.cutomer-view-point tr td button:hover{
+    background-color: rgba(255, 25, 25, 0.938);
+    color: black;
+    border-radius: 5px;
+}
+
+
+
+
+.admin-add-products-div{
+    padding: 10px;
+    background-color: white;
+    display: none;
+}
+.admin-add-products-div h1{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 2em;
+    text-align: center;
+    margin: 10px 0px 10px;
+}
+.admin-product-div{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    flex-direction: row;
+    padding: 10px;
+    row-gap: 30px;
+    column-gap: 30px;
+}
+.admin-product-details{
+    padding: 10px;
+    border: 2px solid black;
+    box-shadow: 2px 2px 2px;
+    width: 18%;
+}
+.admin-product-img{
+    padding: 10px;
+}
+.admin-product-img img{
+    width: 100%;
+    border: 2px black solid;
+    height: 300px;
+}
+.admin-products-brand{
+    padding: 10px;
+}
+.admin-products-brand h3{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 1.2em;
+}
+.admin-product-brand-details{
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+    flex-direction: column;
+}
+
+.admin-products-name b{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 1em;
+}
+.admin-products-price-option{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 10px 0px 5px;
+}
+.admin-products-price-option span,p{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 1em;
+}
+.admin-products-price-option p{
+    color: red;
+}
+
+.operation-icon{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    row-gap: 20px;
+    padding: 10px;
+}
+.action-form form button{
+    width:50px; padding:10px; background-color: red; border:none; cursor: pointer;
+}
+.action-form form button i{
+    font-size: 1.2em;
+}
+
+.product-offer-discount-and-price b{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 1em;
+    color: rgb(6, 255, 6);
+}
+.cross-price{
+    text-decoration: line-through;
+}
+
+
+
+
+
+.admin-login-heading{
+    padding: 10px;
+    text-align: center;
+}
+.admin-login-heading h1{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 2.5em;
+    margin: 20px 0px 20px;
+    font-weight: 400;
+    color: #2A004E;
+}
+.admin-login-page-design{
+    padding: 10px;
+    background-color: white;
+}
+.admin-login-columns{
+    padding: 10px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-row-gap: 20px;
+    grid-column-gap: 20px;
+}
+.admin-login-photo{
+    padding: 10px;
+    border-right: 2px black solid;
+}
+.admin-login-photo img{
+    width: 100%;
+}
+.admin-login-form{
+    padding: 10px;
+    display: flex;
+    align-items: center;
+}
+.admin-login-form .form{
+    background-color: white;
+    padding: 10px;
+    box-shadow: 2px 5px 5px;
+    border-radius: 5px;
+    width: 100%;
+}
+.admin-login-form .form h2{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 1.5em;
+    margin: 20px 0px 20px;
+    text-align: center;
+}
+.admin-login-form .form form{
+    padding: 10px;
+    margin-right: 10px;
+}
+.admin-login-form .form form label{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 1.2em;
+}
+.admin-login-form .form form input[type="text"]{
+    display: block;
+    margin: 10px 0px 10px;
+    padding: 10px;
+    padding-left: 10px;
+    width: 100%;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 0.9em;
+}
+.admin-login-form .form form input[type="text"]:focus{
+    outline: none;
+}
+.admin-login-form .form form input[type="submit"]{
+    padding: 10px;
+    margin: 10px 0px 10px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 1.2em;
+    background-color: rgb(255, 30, 0);
+    border: none;
+    border-radius: 2px;
+    color: white;
+    cursor: pointer;
+}
+.admin-login-form .form form input[type="submit"]:hover{
+    background-color: rgb(211, 3, 3);
+    color: black;
+}
+.admin-logout{
+    padding: 10px;
+}
+.admin-logout p a{
+    color: rgb(0, 204, 255);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 1.2em;
+    cursor: pointer;
+    text-decoration: none;
+}
+.admin-logout p a:hover{
+    text-decoration: underline;
+}
+
+
+
+
+
+@media screen and (max-width: 600px) {
+    .main-back-photo{
+        height: 40vh;
+        display: flex;
+        justify-content: center; 
+        align-items: center;
+    }
+    .slider-frame{
+        height: 180px;
+        width: 80%;
+    }
+    .img-container img{
+        height: 100%;
+    }
+    .card-link{
+        padding: 10px;
+        width: 80%;
+        height: 35%;
+    }
+    .card-link img{
+        width: 100%;
+        height: 150px;
+    }
+    .container-body{
+        min-height: 55vh;
+    }
+    .products-offer{
+        row-gap: 20px;
+    }
+    .pro-off{
+        width: 40%;
+    }
+    .product-heading{
+        font-size: 2em;
+    }
+    .offer-name{
+        font-size: 1em;
+    }
+    .off-price{
+        flex-direction: column;
+    }
+    .additional-details{
+        flex-wrap: wrap; 
+    }
+    .shopping{
+        width: 40%;
+    }
+    .icon-details{
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .sign-in-login{
+        width: 70%;
+    }
+    .sign-in-box{
+        flex-direction: column;
+        row-gap: 20px;
+        width: 80%;
+    }
+    .img-photo{
+        width: 100%;
+    }
+    .sign-in-details{
+        width: 100%;
+    }
+    .forget{
+        flex-direction: column;
+        align-items: normal;
+        row-gap: 10px;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    }
+    .about-details{
+        width: 83%;
+    }
+    .contact-us-shorts{
+        flex-direction: column;
+        row-gap: 20px;
+        padding: 20px;
+    }
+    .contact-us-details{
+        width: 100%;
+    }
+    .contact-us-message-div{
+        flex-direction: column;
+        row-gap: 30px;
+    }
+    .message-paragrap{
+        width: 100%;
+    }
+    .contact-message-div{
+        width: 100%;
+    }
+    .filter-icon p{
+        display: none;
+    }
+    .products-box{
+        row-gap: 30px;
+        column-gap: 20px;
+        justify-content: center;
+    }
+    .product-content{
+        width: 80%;
+    }
+    .product-content .products-img img{
+        height: 50vw;
+    }
+    .filter-option{
+        left: 0%;
+        width: 100%;
+        height: 50%;
+    }
+    .product-details-inform{
+        grid-template-columns: 1fr;
+    }
+    .product-add-to-cart-option form{
+        left: 0;
+    }
+    .add-to-cart-items{
+        grid-template-columns: 1fr 1fr;
+    }
+    .select-tick-item{
+        border: none;
+        order: -1;
+        display: block;
+    }
+    .select-tick-item input{
+        transform: scale(1.8);
+    }
+    .add-to-cart-delete-icon{
+        text-align: right;
+    }
+    .total-price-and-checkout{
+        padding: 0px;
+    }
+    .total-price-and-checkout h2{
+        font-size: 1.1em;
+        padding: 0px;
+    }
+    .chekout-button a button{
+        font-size: 1em;
+        padding: 5px;
+    }
+    .filter-meadia{
+        height: 60vh;
+    }
+    .filter-content-div i{
+        top: 55vh;
+    }
+    .admin-name-div h1{
+        font-size: 1.4em;
+    }
+    .admin-photo img{
+        height: 40vh;
+    }
+    .filter-for-admin{
+        height: 80%;
+    }
+    .main-admin-select-box{
+        flex-direction: column;
+    }
+    .admin-product-details{
+        width: 80%;
+    }
+    .admin-login-columns{
+        grid-template-columns: 1fr;
+    }
+    .admin-login-photo{
+        border-right: none;
+        border-bottom: 2px black solid;
+    }
+    .admin-login-heading h1{
+        font-size: 2em;
+    }
+    .cutomer-view-point{
+        width: 100%;
+    }
+    .update-form-body{
+        flex-direction: column;
+        row-gap: 30px;
+    }
+    .off-img img{
+        height: 200px;
+    }
+}
+
+
+@media screen and (min-width: 600px) and (max-width: 768px){
+    .additional-details{
+        flex-wrap: wrap;
+    }
+    .shopping{
+        width: 25%;
+    }
+    .sign-in-login{
+        width: 50%;
+    }
+    .forget{
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    }
+    .about-details{
+        width: 40%;
+    }
+    .main-back-photo{
+        height: 60vh;
+    }
+    .slider-frame{
+        height: 200px;
+        width: 90%;
+    }
+    .products-offer{
+        row-gap: 10px;
+    }
+    .pro-off{
+        width: 30%;
+    }
+
+    .contact-us-shorts{
+        flex-direction: column;
+        row-gap: 20px;
+        padding: 20px;
+    }
+    .contact-us-details{
+        width: 100%;
+    }
+    .message-paragrap{
+        width: 50%;
+    }
+    .contact-message-div{
+        width: 48%;
+    }
+    .products-box{
+        row-gap: 30px;
+        justify-content: space-around;
+    }
+    .product-content{
+        width: 40%;
+    }
+    .filter-option{
+        left: 50%;
+        width: 50%;
+    }
+    .product-add-to-cart-option{
+        padding: 0px;
+    }
+    .add-to-cart-products{
+        grid-template-columns: 1fr 1fr;
+        grid-column-gap: 20px;
+    }
+    .add-to-cart-items{
+        grid-template-columns: 1fr 1fr;
+    }
+    .select-tick-item{
+        border: none;
+        order: -1;
+        display: block;
+    }
+    .select-tick-item input{
+        transform: scale(1.8);
+    }
+    .add-to-cart-delete-icon{
+        text-align: right;
+    }
+    .admin-name-div h1{
+        font-size: 2em;
+    }
+    .admin-product-details{
+        width: 28%;
+    }
+    .offer-front-photo-form{
+        width: 100%;
+    }
+    .form-category{
+        flex-direction: column;
+        align-items: first baseline;
+    }
+    .off-img img{
+        height: 250px;
+    }
+    .off-price{
+        flex-direction: column;
+    }
+}
+
+@media screen and (max-width: 440px){
+    .form-category{
+        flex-direction: column;
+        align-items: first baseline;
+    }
+}
